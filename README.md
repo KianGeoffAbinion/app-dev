@@ -1,6 +1,6 @@
 # The Walking Dead
 
-The **Walking Dead** is a post-apocalyptic horror television series that follows a group of survivors, led by former sheriff's deputy Rick Grimes, who travel in search of a safe and secure home after a zombie apocalypse. As they struggle to survive in a world overrun by the undead, they face not only the challenges posed by the "walkers," but also the conflicts that arise within their own group.
+The **Walking Dead** is a post-apocalyptic horror television series that follows a group of survivors, led by former sheriff's deputy Rick Grimes, who travel in search of a safe and secure home after a zombie apocalypse. As they struggle to survive in a world overrun by the undead, they face not only the challenges posed by the _"walkers,"_ but also the conflicts that arise within their own group.
 
 _Key Characters_
 
